@@ -1,0 +1,30 @@
+[
+    {
+        "label": "C++：编译并运行当前文件",
+        "shell": {
+            "program": "cmd.exe",
+        },
+        "cwd": "$ZED_WORKTREE_ROOT",
+        "command": "call \"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Auxiliary\\Build\\vcvars64.bat\" && cl /nologo /EHsc /std:c++17 /W4 \"$ZED_FILE\" /Fe:zed-cpp-run.exe && .\\zed-cpp-run.exe",
+        "save": "current",
+        "reveal": "always",
+    },
+    {
+        "label": "Python：运行当前文件",
+        "shell": {
+            "program": "cmd.exe",
+        },
+        "cwd": "$ZED_WORKTREE_ROOT",
+        "command": "C:\\Users\\shen\\miniconda3\\Scripts\\conda.exe",
+        "args": [
+            "run",
+            "-n",
+            "base",
+            "--no-capture-output",
+            "python",
+            "$ZED_FILE",
+        ],
+        "save": "current",
+        "reveal": "always",
+    },
+]
